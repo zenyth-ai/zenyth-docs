@@ -1,0 +1,27 @@
+{
+  "groups": {
+    "start": "תחילת עבודה",
+    "use": "שימוש ב־Zenyth",
+    "extend": "חיבור והרחבה",
+    "cloud": "ענן וצוותים",
+    "account": "חשבון ונתונים",
+    "help": "עזרה",
+    "developers": "מפתחים"
+  },
+  "ui": {
+    "home": "דף הבית של Zenyth",
+    "guide": "מדריך",
+    "next": "הבא",
+    "indexTitle": "איך משתמשים ב-Zenyth",
+    "indexLede": "מיצירת חשבון ועד כל פקודה בטרמינל. חסר משהו? כתבו ל-support@zenyth.sbs",
+    "metaTitle": "מדריך — Zenyth",
+    "metaDescription": "איך משתמשים ב-Zenyth: תחילת העבודה, האפליקציה, הטרמינל, שערים, המודלים שמאוחסנים אצלנו, צוותים, ZNTH והנתונים שלכם.",
+    "pageTitle": "{title} — מדריך Zenyth",
+    "search": "חיפוש במדריך",
+    "noResults": "אין עמוד מתאים",
+    "onThisPage": "בעמוד הזה",
+    "previous": "הקודם",
+    "edit": "עריכת העמוד ב־GitHub",
+    "untranslated": "העמוד הזה עדיין לא תורגם, ולכן הוא מוצג באנגלית. אפשר לתרגם אותו ב־GitHub."
+  }
+}

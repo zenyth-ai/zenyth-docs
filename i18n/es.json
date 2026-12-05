@@ -1,0 +1,27 @@
+{
+  "groups": {
+    "start": "Primeros pasos",
+    "use": "Usar Zenyth",
+    "extend": "Conectar y ampliar",
+    "cloud": "Nube y equipos",
+    "account": "Cuenta y datos",
+    "help": "Ayuda",
+    "developers": "Desarrolladores"
+  },
+  "ui": {
+    "home": "Inicio de Zenyth",
+    "guide": "Guía",
+    "next": "Siguiente",
+    "indexTitle": "Cómo usar Zenyth",
+    "indexLede": "Desde crear una cuenta hasta cada comando de la terminal. ¿Falta algo? Escribe a support@zenyth.sbs.",
+    "metaTitle": "Guía — Zenyth",
+    "metaDescription": "Cómo usar Zenyth: primeros pasos, la app, la terminal, gateways, modelos alojados, equipos, ZNTH y tus datos.",
+    "pageTitle": "{title} — Guía de Zenyth",
+    "search": "Buscar en la guía",
+    "noResults": "Ninguna página coincide",
+    "onThisPage": "En esta página",
+    "previous": "Anterior",
+    "edit": "Editar esta página en GitHub",
+    "untranslated": "Esta página aún no está traducida, así que se muestra en inglés. Puedes traducirla en GitHub."
+  }
+}
